@@ -1,13 +1,13 @@
 /* Citation metrics, written automatically by scripts/update_metrics.py. Do not edit by hand. */
 window.CV_METRICS = {
- "updated": "2026-11-30",
+ "updated": "2026-12-03",
  "errors": {
   "scopus": "No SCOPUS_API_KEY set; add it as a repository secret to enable this source.",
   "wos": "No WOS_API_KEY set; add it as a repository secret to enable this source."
  },
  "scholar": {
-  "citations": 188,
-  "citationsSince": 174,
+  "citations": 189,
+  "citationsSince": 175,
   "sinceLabel": "Since 2021",
   "hIndex": 9,
   "hIndexSince": 9,
@@ -53,7 +53,7 @@ window.CV_METRICS = {
    },
    {
     "year": 2026,
-    "citations": 37
+    "citations": 38
    }
   ],
   "top": [
@@ -119,6 +119,6 @@ window.CV_METRICS = {
    }
   ],
   "url": "https://scholar.google.com/citations?hl=en&user=pJ89c1YAAAAJ",
-  "updated": "2026-11-30"
+  "updated": "2026-12-03"
  }
 };
