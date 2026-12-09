@@ -1,14 +1,13 @@
 /* Citation metrics, written automatically by scripts/update_metrics.py. Do not edit by hand. */
 window.CV_METRICS = {
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "errors": {
-  "scholar": "Last fetch failed (HTTP Error 403: Forbidden); showing the previous figures.",
   "scopus": "No SCOPUS_API_KEY set; add it as a repository secret to enable this source.",
   "wos": "No WOS_API_KEY set; add it as a repository secret to enable this source."
  },
  "scholar": {
-  "citations": 189,
-  "citationsSince": 175,
+  "citations": 191,
+  "citationsSince": 177,
   "sinceLabel": "Since 2021",
   "hIndex": 9,
   "hIndexSince": 9,
@@ -54,7 +53,7 @@ window.CV_METRICS = {
    },
    {
     "year": 2026,
-    "citations": 38
+    "citations": 40
    }
   ],
   "top": [
@@ -113,13 +112,13 @@ window.CV_METRICS = {
     "citations": 10
    },
    {
-    "title": "Comparative analysis and fusion of MRI and PET images based on wavelets for clinical diagnosis",
-    "venue": "International Journal of Electronics and Telecommunication 68 (4), 867-873, 2022",
-    "year": "2022",
+    "title": "Deep Learning for Pothole Detection: Exploring YOLO V8 Algorithm's Performance in Pavement Detection",
+    "venue": "2024 International Conference on Data Science and Network Security (ICDSNS), 2024",
+    "year": "2024",
     "citations": 9
    }
   ],
   "url": "https://scholar.google.com/citations?hl=en&user=pJ89c1YAAAAJ",
-  "updated": "2026-12-03"
+  "updated": "2026-12-09"
  }
 };
