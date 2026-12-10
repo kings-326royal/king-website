@@ -1,13 +1,13 @@
 /* Citation metrics, written automatically by scripts/update_metrics.py. Do not edit by hand. */
 window.CV_METRICS = {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "errors": {
   "scopus": "No SCOPUS_API_KEY set; add it as a repository secret to enable this source.",
   "wos": "No WOS_API_KEY set; add it as a repository secret to enable this source."
  },
  "scholar": {
-  "citations": 191,
-  "citationsSince": 177,
+  "citations": 192,
+  "citationsSince": 178,
   "sinceLabel": "Since 2021",
   "hIndex": 9,
   "hIndexSince": 9,
@@ -53,7 +53,7 @@ window.CV_METRICS = {
    },
    {
     "year": 2026,
-    "citations": 40
+    "citations": 41
    }
   ],
   "top": [
@@ -61,7 +61,7 @@ window.CV_METRICS = {
     "title": "Brain tumour classification: a comprehensive systematic review on various constraints",
     "venue": "Computer Methods in Biomechanics and Biomedical Engineering: Imaging …, 2023",
     "year": "2023",
-    "citations": 19
+    "citations": 20
    },
    {
     "title": "Prediction of the COVID disease using lung CT images by Deep Learning algorithm: DETS-optimized Resnet 101 classifier",
@@ -119,6 +119,6 @@ window.CV_METRICS = {
    }
   ],
   "url": "https://scholar.google.com/citations?hl=en&user=pJ89c1YAAAAJ",
-  "updated": "2026-12-09"
+  "updated": "2026-12-10"
  }
 };
