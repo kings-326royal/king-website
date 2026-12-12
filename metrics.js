@@ -1,13 +1,13 @@
 /* Citation metrics, written automatically by scripts/update_metrics.py. Do not edit by hand. */
 window.CV_METRICS = {
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "errors": {
   "scopus": "No SCOPUS_API_KEY set; add it as a repository secret to enable this source.",
   "wos": "No WOS_API_KEY set; add it as a repository secret to enable this source."
  },
  "scholar": {
-  "citations": 192,
-  "citationsSince": 178,
+  "citations": 193,
+  "citationsSince": 179,
   "sinceLabel": "Since 2021",
   "hIndex": 9,
   "hIndexSince": 9,
@@ -91,7 +91,7 @@ window.CV_METRICS = {
     "title": "A Novel MRI and PET Image Fusion in the NSST Domain Using YUV Color Space Based on Convolutional Neural Networks: J. Sebastian and GRG King",
     "venue": "Wireless Personal Communications 131 (3), 2295-2309, 2023",
     "year": "2023",
-    "citations": 11
+    "citations": 12
    },
    {
     "title": "Handbook of deep learning in biomedical engineering and health informatics",
@@ -119,6 +119,6 @@ window.CV_METRICS = {
    }
   ],
   "url": "https://scholar.google.com/citations?hl=en&user=pJ89c1YAAAAJ",
-  "updated": "2026-12-10"
+  "updated": "2026-12-12"
  }
 };
