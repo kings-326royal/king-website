@@ -111,6 +111,13 @@ window.CV_DATA = {
   ],
   "books": [
    {
+    "id": "b6",
+    "text": "G. R. Gnana King and J. H. Jensha Haennah, “IoT in water resource management: sustainable use and circular economy innovations,” in *Blue Revolution: Sustainable Water Use and Circular Economy Innovations* (Urban Sustainability series), Springer Nature Singapore, 2026, pp. 145–162. ISBN 9789819519156, E-ISBN 9789819519163. doi: 10.1007/978-981-95-1916-3_9",
+    "year": "2026",
+    "key": true,
+    "kind": "Chapter"
+   },
+   {
     "id": "b1",
     "text": "“Machine learning based devices for pregnant women,” in *Predicting Pregnancy Complications Through Artificial Intelligence and Machine Learning*, IGI Global, 2023, ch. 11, pp. 199–204. ISBN 9781668489741. ISBN-10 1668489740, E-ISBN 9781668489765. doi: 10.4018/979-8-3693-1718-1.ch011. https://www.igi-global.com/chapter/machine-learning-based-devices-for-pregnant-women/332216",
     "year": "2023",
@@ -649,6 +656,13 @@ window.CV_DATA = {
    }
   ],
   "journals": [
+   {
+    "id": "j36",
+    "text": "J. H. Jensha Haennah and G. R. Gnana King, “PRISM: a novel deep learning framework with resilient fuzzy whale optimization for automated COVID-19 detection from chest X-rays,” *Journal of Microbiological Methods*, vol. 250, 107721, 2026. doi: 10.1016/j.mimet.2026.107721",
+    "year": "2026",
+    "key": true,
+    "index": "SCI"
+   },
    {
     "id": "j1",
     "text": "G. R. Gnana King, “A multi-layer complex graph network for robust sleep stage classification and sleep disorder detection from single-channel EEG signals,” *Biomedical Signal Processing and Control*, vol. 120, Part A, 110045, 2026. doi: 10.1016/j.bspc.2026.110045",
@@ -1419,5 +1433,5 @@ window.CV_DATA = {
    }
   ]
  },
- "updatedAt": "2026-10-29"
+ "updatedAt": "2026-12-16"
 };
