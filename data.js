@@ -120,7 +120,7 @@ window.CV_DATA = {
    },
    {
     "id": "b1",
-    "text": "“Machine learning based devices for pregnant women,” in *Predicting Pregnancy Complications Through Artificial Intelligence and Machine Learning*, IGI Global, 2023, ch. 11, pp. 199–204. ISBN 9781668489741. ISBN-10 1668489740, E-ISBN 9781668489765. doi: 10.4018/979-8-3693-1718-1.ch011. https://www.igi-global.com/chapter/machine-learning-based-devices-for-pregnant-women/332216",
+    "text": "“Machine learning based devices for pregnant women,” in *Technological Tools for Predicting Pregnancy Complications*, IGI Global, 2023, ch. 11, pp. 199–204. ISBN 9798369317181, E-ISBN 9798369317198. doi: 10.4018/979-8-3693-1718-1.ch011. https://www.igi-global.com/chapter/machine-learning-based-devices-for-pregnant-women/332216",
     "year": "2023",
     "key": true,
     "kind": "Chapter",
@@ -676,7 +676,7 @@ window.CV_DATA = {
   "journals": [
    {
     "id": "j37",
-    "text": "J. H. Jensha Haennah and G. R. Gnana King, “Separating spoilage from elapsed time in low-cost MQ-sensor electronic noses: leakage-aware evaluation, simulation, and a drift-robust edge pipeline,” *IEEE Transactions on AgriFood Electronics*, early access, pp. 1–10, 2026. doi: 10.1109/TAFE.2026.3756562",
+    "text": "J. H. Jensha Haennah and G. R. Gnana King, “Separating spoilage from elapsed time in low-cost MQ-sensor electronic noses: leakage-aware evaluation, simulation, and a drift-robust edge pipeline,” *IEEE Transactions on AgriFood Electronics*, early access, pp. 1–10, 16 Dec. 2026. doi: 10.1109/TAFE.2026.3756562",
     "year": "2026",
     "key": true,
     "index": "IEEE Xplore"
