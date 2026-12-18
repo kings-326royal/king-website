@@ -386,10 +386,10 @@ const SECTIONS=[
  {key:"experience",title:"Professional experience",group:"Career",table:true,fields:[T("period","Period"),T("role","Position"),T("org","Institution")]},
  {key:"education",title:"Education",group:"Career",table:true,fields:[T("year","Year"),T("degree","Degree"),T("org","Institution")]},
  {key:"scholars",title:"Ph.D. supervision",group:"Career",table:true,fields:[T("name","Scholar"),T("mode","Mode"),T("year","Year"),T("status","Status")]},
- {key:"journals",title:"Journal publications",group:"Research",fields:[T("text","Citation",{type:"area"}),T("year","Year"),T("index","Indexing (SCI, ESCI, Scopus…)"),T("key","Show in resume and summary",{type:"check"})]},
- {key:"conferences",title:"Conference papers and presentations",group:"Research",fields:[T("text","Citation",{type:"area"}),T("year","Year"),T("index","Indexing / publisher"),T("key","Show in resume and summary",{type:"check"})]},
+ {key:"journals",title:"Journal publications",group:"Research",fields:[T("text","Citation",{type:"area"}),T("year","Year"),T("index","Indexing: list all that apply, e.g. SCI, Scopus"),T("key","Show in resume and summary",{type:"check"})]},
+ {key:"conferences",title:"Conference papers and presentations",group:"Research",fields:[T("text","Citation",{type:"area"}),T("year","Year"),T("index","Indexing / publisher: list all that apply, e.g. IEEE Xplore, Scopus"),T("key","Show in resume and summary",{type:"check"})]},
  {key:"patents",title:"Patents",group:"Research",fields:[T("text","Patent details",{type:"area"}),T("year","Year"),T("status","Status (Granted / Published)"),T("key","Show in resume and summary",{type:"check"})]},
- {key:"books",title:"Books and book chapters",group:"Research",fields:[T("text","Citation",{type:"area"}),T("year","Year"),T("kind","Type",{type:"select",opts:["Book","Chapter"]}),T("key","Show in resume and summary",{type:"check"})]},
+ {key:"books",title:"Books and book chapters",group:"Research",fields:[T("text","Citation",{type:"area"}),T("year","Year"),T("kind","Type",{type:"select",opts:["Book","Chapter"]}),T("index","Indexing, e.g. Scopus"),T("key","Show in resume and summary",{type:"check"})]},
  {key:"grants",title:"Research grants and funding",group:"Research",table:true,fields:[T("year","Year"),T("sponsor","Sponsor"),T("purpose","Purpose"),T("amount","Amount in ₹ (e.g. 1000000, 10,00,000 or 10 lakh)",{type:"amount"}),T("kind","Type",{type:"select",opts:KIND_OPTS}),T("key","Show in resume and summary",{type:"check"})]},
  {key:"consultancy",title:"Consultancy",group:"Research",fields:[T("text","Details",{type:"area"}),T("year","Year")]},
  {key:"innovations",title:"Projects and innovations",group:"Research",fields:[T("text","Details",{type:"area"}),T("year","Year")]},
@@ -428,9 +428,10 @@ const SRC_NAME={scholar:"Google Scholar",scopus:"Scopus",wos:"Web of Science"},S
 function primaryMetrics(){const m=state.metrics||{};for(const k of ["scholar","scopus","wos"]){const x=m[k];if(x&&x.citations!=null)return{citations:x.citations,h:x.hIndex,i10:x.i10,src:SRC_NAME[k],updated:x.updated,auto:true}}
   const p=state.profile||{};if(p.citations||p.hindex)return{citations:p.citations,h:p.hindex,src:p.metricsNote?p.metricsNote.replace(/^as per /i,""):"",auto:false};return null}
 const fmtDate=d=>d?new Date(d+"T00:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"}):"";
-const isSCI=i=>/(^|[^E])SCI\b/i.test(i.index||"");
-function idxClass(i){const s=i.index||"";if(/ESCI/i.test(s))return"ESCI";if(isSCI(i))return"SCI";if(/scopus/i.test(s))return"Scopus";if(/ieee/i.test(s))return"IEEE Xplore";return"Not indexed / other"}
-const IDX_ORDER=["SCI","ESCI","Scopus","IEEE Xplore","Not indexed / other"];
+// A publication counts under every index named in its Indexing field, so "SCI, Scopus" adds one to both bars
+const INDEXES=[["Scopus",/scopus/i],["SCI",/(^|[^E])SCIE?\b/i],["ESCI",/ESCI/i],["IEEE Xplore",/ieee/i]];
+function indexing(){const all=[...items("journals"),...items("conferences"),...items("books")];
+  return{total:all.length,indexed:all.filter(i=>INDEXES.some(([,re])=>re.test(i.index||""))).length,rows:INDEXES.map(([label,re])=>({label,value:all.filter(i=>re.test(i.index||"")).length}))}}
 function fundTotals(){const g=items("grants");const sum=k=>g.filter(x=>x.kind===k).reduce((a,x)=>a+(Number(x.amount)||0),0);return{research:sum("Research grant"),events:sum("Event grant")}}
 
 function stats(){
@@ -523,14 +524,14 @@ function stackSVG(data,o){
 function renderCharts(){
   const j=items("journals").length,c=items("conferences").length,b=items("books").length;
   const parts=[{label:"Journals",value:j,color:"var(--s1)"},{label:"Conferences",value:c,color:"var(--s2)"},{label:"Books and chapters",value:b,color:"var(--s3)"}];
-  const idx=IDX_ORDER.map(l=>({label:l,value:items("journals").filter(i=>idxClass(i)===l).length}));
+  const ix=indexing();
   const ys=yearSeries();
   $("#charts").innerHTML=`
    <div class="panel chart"><h3>Publication outputs</h3><p class="sub">${j+c+b} publications by type</p>
      <div style="max-width:220px;margin:0 auto">${donutSVG(parts,{size:200,thick:30,center:String(j+c+b),sub:"publications",vars:true,aria:"Publications by type"})}</div>
      <div class="legend">${parts.map(p=>`<span><i style="background:${p.color}"></i>${esc(p.label)}<b>${p.value}</b></span>`).join("")}</div></div>
-   <div class="panel chart"><h3>Journal papers by indexing</h3><p class="sub">Each paper counted once, under its highest index</p>
-     ${hbarsSVG(idx,{width:300,rh:36,labelW:124,fs:13,vars:true,aria:"Journal papers by indexing"})}</div>
+   <div class="panel chart"><h3>Publications by indexing</h3><p class="sub">${ix.indexed} of ${ix.total} journal papers, conference papers and chapters are indexed. One listed in two indexes counts in both.</p>
+     ${hbarsSVG(ix.rows,{width:300,rh:36,labelW:124,fs:13,vars:true,aria:"Publications by indexing"})}</div>
    <div class="panel chart wide"><h3>Publications per year</h3><p class="sub">Journal and conference papers with a known year</p>
      <div class="legend" style="margin:0 0 6px"><span><i style="background:var(--s1)"></i>Journal</span><span><i style="background:var(--s2)"></i>Conference</span></div>
      ${ys.length?stackSVG(ys,{width:560,height:210,c1:"var(--s1)",c2:"var(--s2)",vars:true,aria:"Publications per year"}):`<p class="hint">No dated publications yet.</p>`}</div>`;
@@ -577,7 +578,7 @@ function infographic(){
   const NAVY="#14264a",GOLD="#e9b65c";
   const j=items("journals").length,c=items("conferences").length,b=items("books").length;
   const parts=[{label:"Journal publications",value:j,color:"#2a78d6"},{label:"Conference papers",value:c,color:"#eb6834"},{label:"Books and chapters",value:b,color:"#1baf7a"}];
-  const idx=IDX_ORDER.map(l=>({label:l==="Not indexed / other"?"Other":l,value:items("journals").filter(i=>idxClass(i)===l).length}));
+  const ix=indexing();
   const ini=String(p.name||"GK").replace(/^Dr\.?\s*/i,"").split(/[\s.]+/).filter(Boolean);const mono=(ini[ini.length-2]||"").charAt(0)+(ini[ini.length-1]||"").charAt(0);
   const emails=String(p.email||"").split(/\s*,\s*/).filter(Boolean);
   const grants=items("grants").filter(g=>g.kind!=="Proposal submitted"&&g.amount).slice().sort((a,b)=>String(b.year).localeCompare(String(a.year)));
@@ -604,7 +605,7 @@ function infographic(){
     <div class="dn">${donutSVG(parts,{size:118,thick:20,center:String(j+c+b),sub:"total outputs",px:118})}<div class="lg">${parts.map(x=>`<div><i style="background:${x.color}"></i>${esc(x.label)}<b>${x.value}</b></div>`).join("")}
     </div></div>
     ${(()=>{const pm=primaryMetrics();if(!pm)return"";return `<div class="mx"><div><b>${esc(pm.citations)}</b>Citations</div><div><b>${esc(pm.h)}</b>h-index${pm.i10!=null?` · i10 ${esc(pm.i10)}`:""}</div><div class="nt">${esc(pm.src||"")}${pm.updated?", "+esc(fmtDate(pm.updated)):""}</div></div>`})()}
-    <h5>Journal papers by indexing</h5>${hbarsSVG(idx,{width:230,rh:15,labelW:62,fs:8,color:"#2a78d6",ink:"#14264a",muted:"#4b5568",px:230})}
+    <h5>Publications by indexing</h5>${hbarsSVG(ix.rows,{width:230,rh:15,labelW:62,fs:8,color:"#2a78d6",ink:"#14264a",muted:"#4b5568",px:230})}
     ${journalNames().length?`<h5>Selected high-impact journals</h5><ul>${journalNames().slice(0,4).map(n=>`<li>${esc(n)}</li>`).join("")}</ul>`:""}</section>
   <section class="card fund"><h4>Research funding <em>&amp;</em> grants</h4>
     ${grants.slice(0,8).map(g=>`<div class="fr"><span class="yr">${esc(g.year||"—")}</span><span class="am">₹${fmtINR(g.amount)}</span><span>${esc(g.sponsor)}${g.purpose?": "+esc(g.purpose):""}</span></div>`).join("")}

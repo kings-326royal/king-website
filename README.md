@@ -13,7 +13,7 @@ A single-page academic profile with downloadable biodata. It runs on GitHub Page
 
 ## What visitors can do
 
-- See the headline statistics and three charts: publications by type, journal papers by indexing, and publications per year.
+- See the headline statistics and three charts: publications by type, publications by indexing, and publications per year.
 - Read every section (experience, publications, patents, grants, service, awards, training).
 - Pick a **Document** and a **File type**. Only you (and visitors you approve) can download; see *Download requests* below.
 
@@ -80,6 +80,7 @@ On a signed-in device, click **Update records** at the bottom of the page (or op
 - **Edit mode** adds **+ Add** to every section and **Edit / ↑ / ↓ / Delete** to every record.
 - Tick **Show in resume and summary** on the records that should appear in the standard resume and one-page summary. The full biodata always includes everything.
 - **Edit profile details** (in the About section) holds the photo, citations, h-index, areas of expertise, key contributions and the mission statement shown on the infographic. Choose a photo there; it is cropped to a square and stored inside `data.js`.
+- In **Indexing**, list every index that applies, separated by commas (for example `SCI, Scopus`). The paper is then counted under each one in the indexing chart.
 - In a citation, put text between `*single stars*` for italics (journal names) or `**double stars**` for bold.
 - Your edits are kept in this browser until you publish them. Visitors see nothing until you publish.
 

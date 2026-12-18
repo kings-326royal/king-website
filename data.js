@@ -115,21 +115,24 @@ window.CV_DATA = {
     "text": "G. R. Gnana King and J. H. Jensha Haennah, “IoT in water resource management: sustainable use and circular economy innovations,” in *Blue Revolution: Sustainable Water Use and Circular Economy Innovations* (Urban Sustainability series), Springer Nature Singapore, 2026, pp. 145–162. ISBN 9789819519156, E-ISBN 9789819519163. doi: 10.1007/978-981-95-1916-3_9",
     "year": "2026",
     "key": true,
-    "kind": "Chapter"
+    "kind": "Chapter",
+    "index": "Scopus"
    },
    {
     "id": "b1",
     "text": "“Machine learning based devices for pregnant women,” in *Predicting Pregnancy Complications Through Artificial Intelligence and Machine Learning*, IGI Global, 2023, ch. 11, pp. 199–204. ISBN 9781668489741. ISBN-10 1668489740, E-ISBN 9781668489765. doi: 10.4018/979-8-3693-1718-1.ch011. https://www.igi-global.com/chapter/machine-learning-based-devices-for-pregnant-women/332216",
     "year": "2023",
     "key": true,
-    "kind": "Chapter"
+    "kind": "Chapter",
+    "index": "Scopus"
    },
    {
     "id": "b2",
     "text": "“Intelligent 5G networks and augmented virtual reality in smart transportation,” in *Artificial Intelligence in Cyber Physical Systems: Principles and Applications*, CRC Press, Feb. 2023. ISBN 9781032164830. https://www.routledge.com/Artificial-Intelligence-in-Cyber-Physical-Systems-Principles-and-Applications/Sagar-Nand-Kumar-Das-Sahana/p/book/9781032164830",
     "year": "2023",
     "key": true,
-    "kind": "Chapter"
+    "kind": "Chapter",
+    "index": "Scopus"
    },
    {
     "id": "b3",
@@ -177,7 +180,7 @@ window.CV_DATA = {
    },
    {
     "id": "c4",
-    "text": "G. King, “Epileptic seizure prediction using deep learning,” *2025 Int. Conf. on Intelligent and Cloud Computing (ICoICC)*, Bhubaneswar, pp. 1–6, 2025. doi: 10.1109/ICoICC64033.2025.11051403",
+    "text": "P. I. Vishnu, V. Rajan and G. R. Gnana King, “Epileptic seizure prediction using deep learning,” *2025 Int. Conf. on Intelligent and Cloud Computing (ICoICC)*, Bhubaneswar, pp. 1–6, 2025. doi: 10.1109/ICoICC64033.2025.11051403",
     "year": "2025",
     "key": true,
     "index": "IEEE Xplore, Scopus"
@@ -199,6 +202,20 @@ window.CV_DATA = {
    {
     "id": "c7",
     "text": "K. V. Chaithanyadas and G. R. G. King, “State-of-art techniques for effective segmentation and classification of pancreatic cancer using deep learning: a review,” *2023 ICCEBS*, Chennai, pp. 1–10, 2023. doi: 10.1109/ICCEBS58601.2023.10449138",
+    "year": "2023",
+    "key": false,
+    "index": "IEEE Xplore, Scopus"
+   },
+   {
+    "id": "c32",
+    "text": "P. Manju, B. R. Devassy, V. Rajan and G. R. Gnana King, “A novel approach for nuclei segmentation using U-Net,” *2023 Int. Conf. on Networking and Communications (ICNWC)*, Chennai, pp. 1–6, 2023. doi: 10.1109/ICNWC57852.2023.10127290",
+    "year": "2023",
+    "key": false,
+    "index": "IEEE Xplore, Scopus"
+   },
+   {
+    "id": "c33",
+    "text": "A. P. Ajith, G. R. Gnana King and K. Vidyamol, “Color attenuation prior based single image dehazing,” *2023 10th Int. Conf. on Signal Processing and Integrated Networks (SPIN)*, Noida, pp. 654–658, 2023. doi: 10.1109/SPIN57001.2023.10116746",
     "year": "2023",
     "key": false,
     "index": "IEEE Xplore, Scopus"
@@ -226,16 +243,17 @@ window.CV_DATA = {
    },
    {
     "id": "c11",
-    "text": "R. Mohanan, J. Jacob and G. R. Gnana King, “A CNN based underage driver detection system,” 4th ICCCES 2022, PPG Institute of Technology, Coimbatore, Sep. 2022.",
+    "text": "R. Mohanan, J. Jacob and G. R. Gnana King, “A CNN based underage driver detection system,” 4th ICCCES 2022, PPG Institute of Technology, Coimbatore, Sep. 2022. Published in Lecture Notes in Electrical Engineering, vol. 977, Springer, 2023, pp. 941–954. doi: 10.1007/978-981-19-7753-4_72",
     "year": "2022",
     "key": false,
-    "index": "Springer"
+    "index": "Springer, Scopus"
    },
    {
     "id": "c12",
-    "text": "A. M. Lazar, B. R. Devassy and G. R. Gnana King, “Real time operated medical assistive robot,” Congress on Intelligent Systems, Christ University, Bangalore (online), Sep. 2022.",
+    "text": "A. M. Lazar, B. R. Devassy and G. R. Gnana King, “Real time operated medical assistive robot,” Congress on Intelligent Systems, Christ University, Bangalore (online), Sep. 2022. Published in Lecture Notes in Networks and Systems, vol. 613, Springer, 2023, pp. 777–788. doi: 10.1007/978-981-19-9379-4_56",
     "year": "2022",
-    "key": false
+    "key": false,
+    "index": "Springer, Scopus"
    },
    {
     "id": "c13",
@@ -657,53 +675,60 @@ window.CV_DATA = {
   ],
   "journals": [
    {
+    "id": "j37",
+    "text": "J. H. Jensha Haennah and G. R. Gnana King, “Separating spoilage from elapsed time in low-cost MQ-sensor electronic noses: leakage-aware evaluation, simulation, and a drift-robust edge pipeline,” *IEEE Transactions on AgriFood Electronics*, early access, pp. 1–10, 2026. doi: 10.1109/TAFE.2026.3756562",
+    "year": "2026",
+    "key": true,
+    "index": "IEEE Xplore"
+   },
+   {
     "id": "j36",
     "text": "J. H. Jensha Haennah and G. R. Gnana King, “PRISM: a novel deep learning framework with resilient fuzzy whale optimization for automated COVID-19 detection from chest X-rays,” *Journal of Microbiological Methods*, vol. 250, 107721, 2026. doi: 10.1016/j.mimet.2026.107721",
     "year": "2026",
     "key": true,
-    "index": "SCI"
+    "index": "SCI, Scopus"
    },
    {
     "id": "j1",
-    "text": "G. R. Gnana King, “A multi-layer complex graph network for robust sleep stage classification and sleep disorder detection from single-channel EEG signals,” *Biomedical Signal Processing and Control*, vol. 120, Part A, 110045, 2026. doi: 10.1016/j.bspc.2026.110045",
+    "text": "V. V. Gopal T and G. R. Gnana King, “A multi-layer complex graph network for robust sleep stage classification and sleep disorder detection from single-channel EEG signals,” *Biomedical Signal Processing and Control*, vol. 120, Part A, 110045, 2026. doi: 10.1016/j.bspc.2026.110045",
     "year": "2026",
     "key": true,
-    "index": "SCI"
+    "index": "SCI, Scopus"
    },
    {
     "id": "j2",
     "text": "K. V. Chaithanyadas and G. R. Gnana King, “Automated detection of pancreatic cancer with segmentation and classification using fusion of UNET and CNN through spider monkey optimization,” *Biomedical Signal Processing and Control*, vol. 102, 107413, 2025. doi: 10.1016/j.bspc.2024.107413",
     "year": "2025",
     "key": true,
-    "index": "SCI"
+    "index": "SCI, Scopus"
    },
    {
     "id": "j3",
     "text": "J. H. J. Haennah, C. S. Christopher and G. R. G. King, “Combined Unet and CNN image classification model for COVID disease detection using CXR/CT imaging,” *Journal of Intelligent & Fuzzy Systems*, vol. 48, no. 5, pp. 627–643, 2025.",
     "year": "2025",
     "key": true,
-    "index": "SCI"
+    "index": "SCI, Scopus"
    },
    {
     "id": "j4",
     "text": "C. K. Vishnudas and G. R. Gnana King, “Computer-aided diagnosis for early detection and staging of human pancreatic tumors using an optimized 3D CNN on computed tomography,” *Multimedia Systems*, vol. 29, pp. 2689–2703, 2023. doi: 10.1007/s00530-023-01146-2",
     "year": "2023",
     "key": true,
-    "index": "SCI"
+    "index": "SCI, Scopus"
    },
    {
     "id": "j5",
     "text": "J. H. J. Haennah, C. S. Christopher and G. R. G. King, “Prediction of the COVID disease using lung CT images by deep learning algorithm: DETS-optimized Resnet 101 classifier,” *Frontiers in Medicine*, vol. 10, 1157000, 2023. doi: 10.3389/fmed.2023.1157000",
     "year": "2023",
     "key": true,
-    "index": "SCI"
+    "index": "SCI, Scopus"
    },
    {
     "id": "j6",
     "text": "J. Sebastian and G. R. Gnana King, “A novel MRI and PET image fusion in the NSST domain using YUV color space based on convolutional neural networks,” *Wireless Personal Communications*, vol. 131, pp. 2295–2309, 2023. doi: 10.1007/s11277-023-10542-w",
     "year": "2023",
     "key": true,
-    "index": "SCI"
+    "index": "SCI, Scopus"
    },
    {
     "id": "j7",
@@ -752,21 +777,21 @@ window.CV_DATA = {
     "text": "A. Z. Sajan and G. R. G. King, “Zebra line detection and speed control system using Raspberry Pi,” *2021 7th Int. Conf. on Advanced Computing and Communication Systems (ICACCS)*, pp. 147–150, 2021. doi: 10.1109/ICACCS51430.2021.9441763",
     "year": "2021",
     "key": false,
-    "index": "IEEE Xplore"
+    "index": "IEEE Xplore, Scopus"
    },
    {
     "id": "j14",
     "text": "A. Joy, T. H. Hafsiya and G. King, “A review on glucose monitoring using enabling technologies of Internet of Things,” *2021 7th ICACCS*, pp. 270–273, 2021. doi: 10.1109/ICACCS51430.2021.9442042",
     "year": "2021",
     "key": false,
-    "index": "IEEE Xplore"
+    "index": "IEEE Xplore, Scopus"
    },
    {
     "id": "j15",
     "text": "S. M. Sali, N. L. Manisha, G. King and K. Vidya Mol, “A review on object detection algorithms for ship detection,” *2021 7th ICACCS*, pp. 1–5, 2021. doi: 10.1109/ICACCS51430.2021.9441801",
     "year": "2021",
     "key": false,
-    "index": "IEEE Xplore"
+    "index": "IEEE Xplore, Scopus"
    },
    {
     "id": "j16",
@@ -867,14 +892,14 @@ window.CV_DATA = {
     "text": "G. R. Gnana King and J. H. Jensha Haennah, “Hybrid compression scheme using precoding block and adaptive fast stationary wavelet transformation,” *Journal of Intelligent & Fuzzy Systems*, vol. 31, no. 1, pp. 415–421, 2016. doi: 10.3233/IFS-162154",
     "year": "2016",
     "key": true,
-    "index": "SCI"
+    "index": "SCI, Scopus"
    },
    {
     "id": "j32",
     "text": "G. R. Gnana King and C. Seldev Christopher, “Improved block based segmentation algorithm for compression of compound images,” *Journal of Intelligent & Fuzzy Systems*, vol. 27, no. 6, pp. 3213–3225, 2014. doi: 10.3233/IFS-141278",
     "year": "2014",
     "key": true,
-    "index": "SCI"
+    "index": "SCI, Scopus"
    },
    {
     "id": "j33",
@@ -1433,5 +1458,5 @@ window.CV_DATA = {
    }
   ]
  },
- "updatedAt": "2026-12-16"
+ "updatedAt": "2026-12-18"
 };
