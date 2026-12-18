@@ -365,8 +365,10 @@ dialog.signin .note{margin:12px 0 0;font-size:12.5px;color:var(--muted)}
 </form></dialog>
 <div class="toast" id="toast" hidden></div>
 <div class="tip" id="tip" hidden></div>
-<script src="data.js"></script>
-<script src="metrics.js"></script>
+<script>
+/* Browsers may reuse a stored data.js for a while after a publish, which pairs the new page with old records. A changing address makes them fetch the current file. */
+["data.js","metrics.js"].forEach(f=>document.write('<script src="'+f+'?t='+Math.floor(Date.now()/60000)+'"><\/script>'));
+</script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js"></script>
