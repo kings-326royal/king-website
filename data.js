@@ -1091,6 +1091,12 @@ window.CV_DATA = {
   ],
   "training": [
    {
+    "id": "tr62",
+    "text": "AICTE ATAL FDP: Next Generation Communications AI Enabled Intelligent Systems, Albertian Institute of Science and Technology (AISAT), 7–12 Dec 2026",
+    "year": "2026",
+    "key": true
+   },
+   {
     "id": "tr1",
     "text": "Participant, 39th Int. Conf. on VLSI Design and 25th Int. Conf. on Embedded Systems (VLSI 2026), Pune, 3–7 Jan 2026",
     "year": "2026",
