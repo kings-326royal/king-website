@@ -655,15 +655,15 @@ window.CV_DATA = {
   ],
   "innovations": [
    {
-    "id": "in5",
-    "text": "Designed and developed a web-based academic management system for student admissions, including the complete user interface and application.",
-    "year": "",
-    "key": true
-   },
-   {
     "id": "in6",
     "text": "Designed and developed this academic profile web app (kings-326royal.github.io/king-website), which builds the resume, biodata and infographic from one set of records, shows live citation metrics and has owner-only editing.",
     "year": "2026",
+    "key": true
+   },
+   {
+    "id": "in5",
+    "text": "Designed and developed a web-based academic management system for student admissions at Sahrdaya College of Engineering and Technology, including the complete user interface and application.",
+    "year": "2025",
     "key": true
    },
    {
