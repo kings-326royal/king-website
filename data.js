@@ -85,9 +85,15 @@ window.CV_DATA = {
   ],
   "awards": [
    {
+    "id": "aw5",
+    "text": "Best Academician Award 2026, presented by Shri V. D. Satheesan, Hon'ble Chief Minister of Kerala",
+    "year": "2026",
+    "key": true
+   },
+   {
     "id": "aw1",
-    "text": "Academic Excellence Award (2019, 2023, 2024)",
-    "year": "2024",
+    "text": "Academic Excellence Award for nine consecutive years (2018–2026)",
+    "year": "2026",
     "key": true
    },
    {
