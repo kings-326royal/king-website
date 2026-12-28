@@ -394,7 +394,7 @@ const SECTIONS=[
  {key:"books",title:"Books and book chapters",group:"Research",fields:[T("text","Citation",{type:"area"}),T("year","Year"),T("kind","Type",{type:"select",opts:["Book","Chapter"]}),T("index","Indexing, e.g. Scopus"),T("key","Show in resume and summary",{type:"check"})]},
  {key:"grants",title:"Research grants and funding",group:"Research",table:true,fields:[T("year","Year"),T("sponsor","Sponsor"),T("purpose","Purpose"),T("amount","Amount in ₹ (e.g. 1000000, 10,00,000 or 10 lakh)",{type:"amount"}),T("kind","Type",{type:"select",opts:KIND_OPTS}),T("key","Show in resume and summary",{type:"check"})]},
  {key:"consultancy",title:"Consultancy",group:"Research",fields:[T("text","Details",{type:"area"}),T("year","Year")]},
- {key:"innovations",title:"Projects and innovations",group:"Research",fields:[T("text","Details",{type:"area"}),T("year","Year")]},
+ {key:"innovations",title:"Projects and innovations",group:"Research",fields:[T("text","Details",{type:"area"}),T("year","Year"),T("key","Show in resume",{type:"check"})]},
  {key:"admin",title:"Administrative responsibilities",group:"Service",fields:[T("text","Role",{type:"area"}),T("key","Show in resume",{type:"check"})]},
  {key:"talks",title:"Invited talks and session chairs",group:"Service",fields:[T("text","Details",{type:"area"}),T("year","Year"),T("key","Show in resume",{type:"check"})]},
  {key:"editorial",title:"Editorial boards and reviewing",group:"Service",fields:[T("text","Details",{type:"area"}),T("key","Show in resume",{type:"check"})]},
@@ -694,6 +694,7 @@ function buildDoc(kind){
     const fs=SEC.grants.fields.filter(f=>(full?["year","sponsor","purpose","amount","kind"]:["year","sponsor","purpose","amount"]).includes(f.k));b.push(tableOf("grants",gr,fs));
     const ft=fundTotals();b.push({t:"p",text:`**Total received:** ₹${fmtINR(ft.research+ft.events)} (research ₹${fmtINR(ft.research)}; programmes ₹${fmtINR(ft.events)}).`})}
   if(items("consultancy").length){b.push({t:"h",text:"Consultancy"});b.push({t:"bullets",items:items("consultancy").map(i=>i.text)})}
+  if(!full)listSection(b,"Projects",keyItems("innovations"));
   if(full){
     listSection(b,"Projects and innovations",items("innovations"));
     listSection(b,"Administrative responsibilities",items("admin"));
