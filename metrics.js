@@ -1,14 +1,13 @@
 /* Citation metrics, written automatically by scripts/update_metrics.py. Do not edit by hand. */
 window.CV_METRICS = {
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "errors": {
-  "scholar": "Last fetch failed (HTTP Error 403: Forbidden); showing the previous figures.",
   "scopus": "No SCOPUS_API_KEY set; add it as a repository secret to enable this source.",
   "wos": "No WOS_API_KEY set; add it as a repository secret to enable this source."
  },
  "scholar": {
-  "citations": 194,
-  "citationsSince": 180,
+  "citations": 195,
+  "citationsSince": 181,
   "sinceLabel": "Since 2021",
   "hIndex": 9,
   "hIndexSince": 9,
@@ -77,16 +76,16 @@ window.CV_METRICS = {
     "citations": 14
    },
    {
+    "title": "Automated detection of pancreatic cancer with segmentation and classification using fusion of UNET and CNN through spider monkey optimization",
+    "venue": "Biomedical Signal Processing and Control 102, 107413, 2025",
+    "year": "2025",
+    "citations": 13
+   },
+   {
     "title": "Fusion of multimodality medical images-A review",
     "venue": "2021 Smart Technologies, Communication and Robotics (STCR), 1-6, 2021",
     "year": "2021",
     "citations": 13
-   },
-   {
-    "title": "Automated detection of pancreatic cancer with segmentation and classification using fusion of UNET and CNN through spider monkey optimization",
-    "venue": "Biomedical Signal Processing and Control 102, 107413, 2025",
-    "year": "2025",
-    "citations": 12
    },
    {
     "title": "A Novel MRI and PET Image Fusion in the NSST Domain Using YUV Color Space Based on Convolutional Neural Networks: J. Sebastian and GRG King",
@@ -120,6 +119,6 @@ window.CV_METRICS = {
    }
   ],
   "url": "https://scholar.google.com/citations?hl=en&user=pJ89c1YAAAAJ",
-  "updated": "2026-12-21"
+  "updated": "2026-12-28"
  }
 };
