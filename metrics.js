@@ -1,6 +1,6 @@
 /* Citation metrics, written automatically by scripts/update_metrics.py. Do not edit by hand. */
 window.CV_METRICS = {
- "updated": "2026-12-28",
+ "updated": "2027-01-01",
  "errors": {
   "scopus": "No SCOPUS_API_KEY set; add it as a repository secret to enable this source.",
   "wos": "No WOS_API_KEY set; add it as a repository secret to enable this source."
@@ -8,7 +8,7 @@ window.CV_METRICS = {
  "scholar": {
   "citations": 195,
   "citationsSince": 181,
-  "sinceLabel": "Since 2021",
+  "sinceLabel": "Since 2022",
   "hIndex": 9,
   "hIndexSince": 9,
   "i10": 9,
@@ -119,6 +119,6 @@ window.CV_METRICS = {
    }
   ],
   "url": "https://scholar.google.com/citations?hl=en&user=pJ89c1YAAAAJ",
-  "updated": "2026-12-28"
+  "updated": "2027-01-01"
  }
 };
